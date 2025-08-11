@@ -1,0 +1,153 @@
+body{
+    font-family: "nunito" , sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+header{
+    background-image: url(WhatsApp\ Image\ 2025-06-26\ at\ 1.13.22\ PM\ \(1\).jpeg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+color: blue;
+display: flex;
+flex-direction: column;
+
+
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+nav{
+    display:flex ;
+    justify-content: space-around;
+    padding: 1.5rem;
+}
+
+
+
+nav.log{
+    font-size: 3.%;
+}
+footer{
+   background-color: rgb(158, 122, 38);
+    padding: 10rem;
+   width: 500pxpx;
+
+   height:100px ;
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+footer ul{
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    width: 300px;
+
+
+}
+
+footer strong{
+    color: #00c2ff;
+    width: 33.3;
+}
+
+
+
+
+
+
+
+
+
+.css{
+    margin: 20px 0;
+    text-align: center;
+    
+}
+
+
+
+
+.content{
+margin: 20px 0;
+text-align: center;
+
+
+}
+.lop{
+    margin: 20px 0;
+    text-align: center;
+}
+.lop{
+    margin: 0;
+    text-align: center;
+    
+}
+
+
+
+
+
+.lon{
+    margin: 20px 0;
+
+
+
+}
+
+
+
+
+.to{
+    margin: 20px 0;
+    text-align: center;
+}
+
+.dv{
+    margin: 20px 0;
+    text-align: center;
+}
+
+.kol{
+    margin: 40px 0;
+
+}
+.g{
+margin: 20px 0;
+text-align: center;
+}
+.main{
+    width: 100%;
+    
+
+}
+
+
+
+.mI{
+    margin: 20px 0;
+    text-align: center;
+    width: 200px;
+}
+
+.HP{
+    margin: 2px 0;
+
+}
+.lo{
+    margin-left: 1000px;
+}
+   
